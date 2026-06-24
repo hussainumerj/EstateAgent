@@ -1,0 +1,196 @@
+
+
+{
+  "properties": [
+    {
+      "id": "prop1",
+      "type": "House",
+      "bedrooms": 3,
+      "price": 750000,
+      "tenure": "Freehold",
+      "description": "Attractive three bedroom semi-detached family home situated within walking distance of local shops, schools and transport links.",
+      "long_description": "This charming three-bedroom semi-detached family home offers an ideal blend of comfortable living space and convenient location. Situated on a sought-after residential road in Petts Wood, the property is within easy walking distance of local shops, highly regarded schools, and excellent transport links including Petts Wood railway station with direct services to London Bridge, Charing Cross, and Cannon Street.\n\nThe ground floor comprises a welcoming entrance hallway leading to a bright and spacious through-lounge/dining room with large bay windows that flood the room with natural light. A separate modern fitted kitchen offers ample storage and worktop space, with access to a private rear garden. Upstairs, three well-proportioned bedrooms provide flexible accommodation for families or professionals, complemented by a contemporary family bathroom.\n\nThe property benefits from a generous rear garden laid mainly to lawn with a patio area perfect for summer entertaining, along with off-street parking and a garage. With its excellent school catchment and proximity to local parks and amenities, this property represents an outstanding opportunity for young families and first-time buyers looking to settle in this desirable area.",
+      "location": "Petts Wood Road, Petts Wood, Orpington BR5",
+      "thumbnail": "/images/prop1/1.jpg",
+      "images": [
+        "/images/prop1/1.jpg",
+        "/images/prop1/2.jpg",
+        "/images/prop1/3.jpg",
+        "/images/prop1/4.jpg",
+        "/images/prop1/5.jpg",
+        "/images/prop1/6.jpg"
+      ],
+      "floorPlan": "/images/prop1/6.jpg",
+      "latitude": 51.388,
+      "longitude": 0.075,
+      "added": {
+        "month": "may",
+        "day": 12,
+        "year": 2026
+      }
+    },
+    {
+      "id": "prop2",
+      "type": "Flat",
+      "bedrooms": 2,
+      "price": 399995,
+      "tenure": "Leasehold",
+      "description": "Beautiful two bedroom garden flat with open-plan kitchen and private courtyard.",
+      "long_description": "This stunning two-bedroom garden flat is beautifully presented throughout and offers a perfect blend of modern convenience and private outdoor space. Situated in a desirable residential location in Orpington, this property provides easy access to local shops, cafes, and Orpington station with frequent services to London.\n\nThe accommodation begins with a welcoming entrance hall leading into a bright and spacious open-plan living and kitchen area, designed with contemporary finishes and high-quality appliances. The living space flows effortlessly into a private courtyard garden, offering a tranquil retreat for al fresco dining or morning coffee. Two generously sized bedrooms provide comfortable accommodation, with the master bedroom featuring built-in wardrobes.\n\nThe flat has been recently refurbished to a high standard, with new flooring, neutral décor, and modern bathroom fittings throughout. Additional benefits include double glazing, gas central heating, and a long lease with low service charges. Ideal for first-time buyers, downsizers, or investors seeking a turnkey property in a prime location with excellent transport connections and local amenities.",
+      "location": "Crofton Road, Orpington BR6",
+      "thumbnail": "/images/prop2/1.jpg",
+      "images": [
+        "/images/prop2/1.jpg",
+        "/images/prop2/2.jpg",
+        "/images/prop2/3.jpg",
+        "/images/prop2/4.jpg",
+        "/images/prop2/5.jpg",
+        "/images/prop2/6.jpg"
+      ],
+      "floorPlan":  "/images/prop2/5.jpg",
+      "latitude": 51.374,
+      "longitude": 0.091,
+      "added": {
+        "month": "September",
+        "day": 14,
+        "year": 2024
+      }
+    },
+    {
+      "id": "prop3",
+      "type": "House",
+      "bedrooms": 4,
+      "price": 950000,
+      "tenure": "Freehold",
+      "description": "Spacious detached family home with large garden and double garage.",
+      "long_description": "This delightful detached family home offers generous living space and is set within a quiet cul-de-sac in a sought-after location. The property features a welcoming entrance hall leading to a bright and airy sitting room with a fireplace, and a modern fitted kitchen with an island and dining area. There are four well-proportioned bedrooms, including a master suite with an en-suite bathroom, and a family bathroom. The property also includes a large rear garden with a patio area, off-street parking, and a double garage.\n\nWith its excellent location, the property is within walking distance of local amenities, schools, and transport links. It represents an ideal opportunity for families seeking a spacious and comfortable home in a desirable area.",
+      "location": "West Street, Bromley BR1",
+      "thumbnail": "/images/prop3/1.jpg",
+      "images": [
+        "/images/prop3/1.jpg",
+        "/images/prop3/2.jpg",
+        "/images/prop3/3.jpg",
+        "/images/prop3/4.jpg",
+        "/images/prop3/5.jpg",
+        "/images/prop3/6.jpg"
+      ],
+      "floorPlan":  "/images/prop3/4.jpg",
+      "latitude": 51.406,
+      "longitude": 0.015,
+      "added": {
+        "month": "January",
+        "day": 5,
+        "year": 2025
+      }
+    },
+    {
+      "id": "prop4",
+      "type": "Flat",
+      "bedrooms": 1,
+      "price": 250000,
+      "tenure": "Leasehold",
+      "description": "Modern one bedroom apartment with balcony and city views.",
+      "long_description": "This sleek and contemporary one-bedroom apartment is perfectly situated in the heart of London's vibrant Baker Street area, offering exceptional city living with stunning skyline views. Located within a modern development, this property provides the ideal urban lifestyle for professionals or couples seeking a stylish and convenient home in a prime Central London location.\n\nThe apartment features an open-plan living area with floor-to-ceiling windows that flood the space with natural light and frame breathtaking views of the London skyline. The modern kitchen is fully integrated with high-end appliances and sleek finishes, while the spacious bedroom offers built-in wardrobes and a peaceful retreat from city life. A stylish bathroom with luxury fittings completes the accommodation.\n\nStep outside onto your private balcony to enjoy morning coffee or evening drinks while taking in panoramic city views. The development offers residents' amenities including secure entry, lift access, and bicycle storage. With Baker Street and Marylebone stations just moments away, and an array of shops, restaurants, and cultural attractions on your doorstep, this apartment represents an exceptional opportunity for city living at its finest.",
+      "location": "Baker Street, London NW1",
+      "thumbnail": "/images/prop4/1.jpg",
+      "images": [
+        "/images/prop4/1.jpg",
+        "/images/prop4/2.jpg",
+        "/images/prop4/3.jpg",
+        "/images/prop4/4.jpg",
+        "/images/prop4/5.jpg",
+        "/images/prop4/6.jpg"
+      ],
+      "floorPlan": "/images/prop4/3.jpg",
+      "latitude": 51.522,
+      "longitude": -0.157,
+      "added": {
+        "month": "March",
+        "day": 18,
+        "year": 2025
+      }
+    },
+    {
+      "id": "prop5",
+      "type": "House",
+      "bedrooms": 5,
+      "price": 1250000,
+      "tenure": "Freehold",
+      "description": "Luxury five bedroom property with swimming pool and cinema room.",
+      "long_description": "This magnificent five-bedroom family home offers luxurious living in a prime location. The property features a spacious open-plan kitchen and living area, perfect for entertaining guests. There are five well-appointed bedrooms, including a luxurious master suite with an en-suite bathroom and walk-in wardrobe. The property also includes a large garden with a swimming pool and a dedicated cinema room for entertainment.\n\nWith its excellent location, the property is within walking distance of local amenities, schools, and transport links. It represents an ideal opportunity for families seeking a spacious and comfortable home in a desirable area.",
+      "location": "Kings Avenue, Beckenham BR3",
+      "thumbnail": "/images/prop5/1.jpg",
+      "images": [
+        "/images/prop5/1.jpg",
+        "/images/prop5/2.jpg",
+        "/images/prop5/3.jpg",
+        "/images/prop5/4.jpg",
+        "/images/prop5/5.jpg",
+        "/images/prop5/6.jpg"
+      ],
+      "floorPlan":  "/images/prop5/6.jpg",
+      "latitude": 51.409,
+      "longitude": -0.030,
+      "added": {
+        "month": "July",
+        "day": 10,
+        "year": 2025
+      }
+    },
+    {
+      "id": "prop6",
+      "type": "Flat",
+      "bedrooms": 3,
+      "price": 550000,
+      "tenure": "Leasehold",
+      "description": "Three bedroom penthouse apartment with terrace and secure parking.",
+      "long_description": "This stylish three-bedroom penthouse apartment offers a luxurious urban lifestyle with a private terrace and secure parking. The property features a modern open-plan living area with floor-to-ceiling windows, a contemporary kitchen, and three well-appointed bedrooms. The master suite includes an en-suite bathroom and walk-in wardrobe, while the remaining bedrooms offer ample space and comfort.\n\nThe private terrace provides an ideal space for outdoor entertaining, while the secure parking ensures the convenience and safety of residents. Located in a prime location, the property is close to local amenities, restaurants, and transport links.",
+      "location": "Canary Wharf, London E14",
+      "thumbnail": "/images/prop6/1.jpg",
+      "images": [
+        "/images/prop6/1.jpg",
+        "/images/prop6/2.jpg",
+        "/images/prop6/3.jpg",
+        "/images/prop6/4.jpg",
+        "/images/prop6/5.jpg",
+        "/images/prop6/6.jpg"
+      ],
+      "floorPlan":   "/images/prop6/5.jpg",
+      "latitude": 51.504,
+      "longitude": -0.019,
+      "added": {
+        "month": "February",
+        "day": 2,
+        "year": 2026
+      }
+    },
+    {
+      "id": "prop7",
+      "type": "House",
+      "bedrooms": 2,
+      "price": 450000,
+      "tenure": "Freehold",
+      "description": "Charming cottage with private garden and renovated interior.",
+      "long_description": "This delightful cottage offers a charming and cozy retreat with a private garden and beautifully renovated interior. The property features a spacious living area, a modern kitchen, and two well-appointed bedrooms. The garden provides a peaceful oasis for relaxation and outdoor activities.\n\nLocated in a quiet neighborhood, the property is close to local amenities, schools, and transport links. It represents an ideal opportunity for those seeking a peaceful and comfortable home in a desirable area.",
+      "location": "High Street, Sevenoaks TN13",
+      "thumbnail": "/images/prop7/1.jpg",
+      "images": [
+        "/images/prop7/1.jpg",
+        "/images/prop7/2.jpg",
+        "/images/prop7/3.jpg",
+        "/images/prop7/4.jpg",
+        "/images/prop7/5.jpg",
+        "/images/prop7/6.jpg"
+      ],
+      "floorPlan": "/images/prop7/2.jpg",
+      "latitude": 51.272,
+      "longitude": 0.190,
+      "added": {
+        "month": "March",
+        "day": 20,
+        "year": 2026
+      }
+    }
+    
+  ]
+}
